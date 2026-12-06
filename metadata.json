@@ -1,0 +1,6 @@
+{
+  "name": "Spendwise",
+  "description": "A comprehensive Personal Finance Management Platform for tracking accounts, transactions, budgets, savings, financial goals, recurring schedules, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
